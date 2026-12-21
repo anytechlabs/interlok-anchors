@@ -1,0 +1,13 @@
+{
+  "org_id": "9acb906d-2493-4024-ad23-775028b03e2a",
+  "from_seq": 934,
+  "to_seq": 935,
+  "count": 2,
+  "merkle_root": "c99619ea4bdd4127f95fab395fd0d69bfe671642bc08c74232ca0b38db98f1ed",
+  "head_hash": "67d8db883d684931cf12e22f91b1cca5187d7f393abff8f5df304734ade97a40",
+  "prev_anchor_hash": "96254f2fdaf220a0514ff42c38c9cee36610ad9445036b163305a5364f9e955b",
+  "ts": "2026-12-21T15:00:01.970Z",
+  "anchor_hash": "08c7235c8229f0bea1258d915608bb0960b22f42181c25a274929d94e5b7fe35",
+  "signature": "vEyPR-hdyrMNI7GOTNZHTo6Zd5WEiganMorp9WqamK9wCrtctrjKRDbzjyjj9s5H2sar6qwCgQhvdXfa_ASufg",
+  "signer_kid": "d4f24b71d67388509be697dd48e2deed"
+}
